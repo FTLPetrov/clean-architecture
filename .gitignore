@@ -1,0 +1,63 @@
+# Build artifacts
+bin/
+obj/
+out/
+artifacts/
+
+# Test outputs & coverage
+TestResult*/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+*.lcov
+*.opencover.xml
+
+# IDE metadata (safe to ignore)
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+_ReSharper*/
+*.DotSettings.user
+
+# Logs & temp files
+logs/
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+*.swp
+*.tlog
+
+# NuGet local stuff (packages restored on build)
+*.nupkg
+*.snupkg
+*.nuspec
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+*.nuget.props
+*.nuget.targets
+
+# Local env files (keep secrets out of git)
+.env
+.env.*
+
+# SQLite / local DB files (optional; keep if you don’t want to commit local DBs)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
